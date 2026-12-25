@@ -31,6 +31,14 @@ https://github.com/RealFakeGitter/notifolders
 
 ## Changelog
 
+### 1.51 (versionCode 52)
+
+- Re-applied folder label height after SystemUI updates row limits so long notification text is not clipped.
+
+### 1.50 (versionCode 51)
+
+- Fixed clipped second text lines in folder notifications: rows now reserve extra height for the app-name label.
+
 ### 1.49 (versionCode 50)
 
 - Fixed Restart System UI by registering the module's restart receiver once System UI's context is ready.
