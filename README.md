@@ -10,6 +10,7 @@ Notifolders groups notifications from chosen apps into collapsible folders in th
 - Optional Silent folder that collects background / keep-running notifications
 - Custom folder order, applied live in the shade
 - Empty folders stay out of the shade
+- Backup & restore of folders/apps/settings to a JSON file
 
 ## Requirements
 
@@ -29,6 +30,22 @@ Notifolders groups notifications from chosen apps into collapsible folders in th
 https://github.com/RealFakeGitter/notifolders
 
 ## Changelog
+
+### 1.49 (versionCode 50)
+
+- Fixed Restart System UI by registering the module's restart receiver once System UI's context is ready.
+
+### 1.48 (versionCode 49)
+
+- Restart System UI asks the module inside System UI to restart itself (no root prompt needed).
+
+### 1.47 (versionCode 48)
+
+- Added a Restart System UI button (with confirmation) to quickly reload the module and folder rows.
+
+### 1.46 (versionCode 47)
+
+- Added Back up and Restore backup buttons (JSON file via the system file picker).
 
 ### 1.45 (versionCode 46)
 
