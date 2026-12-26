@@ -31,6 +31,11 @@ https://github.com/RealFakeGitter/notifolders
 
 ## Changelog
 
+### 1.52 (versionCode 53)
+
+- Restart System UI now requests root first, falling back to the module broadcast.
+- Folder notifications can show heads-up popups again; the alert returns to its folder afterwards.
+
 ### 1.51 (versionCode 52)
 
 - Re-applied folder label height after SystemUI updates row limits so long notification text is not clipped.
