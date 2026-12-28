@@ -31,6 +31,10 @@ https://github.com/RealFakeGitter/notifolders
 
 ## Changelog
 
+### 1.53 (versionCode 54)
+
+- Expanded folders can now show more than SystemUI's 8-child limit (up to 64 notifications) and scroll through them all. Normal notification groups and collapsed folders keep stock behavior.
+
 ### 1.52 (versionCode 53)
 
 - Restart System UI now requests root first, falling back to the module broadcast.
