@@ -7,7 +7,7 @@ Notifolders groups notifications from chosen apps into collapsible folders in th
 - Folder rows in the notification shade, including folders with a single notification
 - Mixed-app folders with each app's name shown on its notifications
 - Per-folder transparency (0–100%); expanding a folder makes it solid while open
-- Optional Silent folder that collects background / keep-running notifications
+- Optional Silent folder that collects silent (low/min importance or flagged silent) and background / keep-running notifications
 - Custom folder order, applied live in the shade
 - Empty folders stay out of the shade
 - Backup & restore of folders/apps/settings to a JSON file
@@ -30,6 +30,10 @@ Notifolders groups notifications from chosen apps into collapsible folders in th
 https://github.com/RealFakeGitter/notifolders
 
 ## Changelog
+
+### 1.55 (versionCode 56)
+
+- Silent folder now also catches low/min importance (soundless) notifications from assigned apps, even when the app does not mark them ongoing (for example TeraBox backup progress and completion). Alert-like notifications (calls, alarms, reminders, events, full-screen alerts) still stay outside the Silent folder.
 
 ### 1.54 (versionCode 55)
 
